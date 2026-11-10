@@ -121,6 +121,9 @@ ul > li:last-child {
 /* header info content */
 .headerInfo > ul {
     display: flex;
+    /* Wrap instead of overflowing: full contact URLs exceed one line and were
+       being clipped at both page edges (the web render already wraps). */
+    flex-wrap: wrap;
     text-align: center;
     justify-content: center;
     margin: 0px auto 0pt !important;
