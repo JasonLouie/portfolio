@@ -20,6 +20,14 @@
 # production
 /build
 
+/tmp
+
+# job application files (cover letters, etc. — personal, not shared)
+/applications
+
+# personal working docs (interview prep, experience notes — not shared)
+/docs
+
 # misc
 .DS_Store
 *.pem
