@@ -1,18 +1,17 @@
 import chatforge from "@/src/assets/chatforge.png";
 import amibroke from "@/src/assets/amibroke.png";
 import familybuddies from "@/src/assets/familybuddies.png";
-import humanize from "@/src/assets/humanize.png";
+// import humanize from "@/src/assets/humanize.png"; // AI Humanizer hidden
 import pokeguesser from "@/src/assets/pokeguesser.png";
 import mangadb from "@/src/assets/mangadb.png";
 import aniguesser from "@/src/assets/aniguesser.png";
 import wordleClone from "@/src/assets/wordle-clone.png";
 import { StaticImageData } from "next/image";
-import { SiFramework, SiClaude, SiAnthropic, SiGooglegemini, SiPython, SiJavascript, SiTypescript, SiDotnet, SiCplusplus, SiMysql, SiHtml5, SiCss3, SiMongoose, SiPassport, SiNextdotjs, SiReact, SiAngular, SiRedux, SiTailwindcss, SiNodedotjs, SiExpress, SiMongodb, SiGit, SiGithub, SiPostman, SiVercel, SiRender, SiNetlify, SiPytest, SiTestinglibrary, SiJunit5, SiJest } from "react-icons/si";
+import { SiFramework, SiClaude, SiAnthropic, SiOpenai, SiPython, SiJavascript, SiTypescript, SiDotnet, SiCplusplus, SiMysql, SiHtml5, SiCss3, SiMongoose, SiPassport, SiNextdotjs, SiReact, SiExpo, SiAngular, SiRedux, SiTailwindcss, SiNodedotjs, SiExpress, SiDrizzle, SiZod, SiSocketdotio, SiMongodb, SiPostgresql, SiRedis, SiSupabase, SiGit, SiGithub, SiGithubactions, SiDocker, SiPostman, SiVercel, SiRender, SiPytest, SiTestinglibrary, SiJunit5, SiJest, SiVitest } from "react-icons/si";
 import { TbBrandCSharp } from "react-icons/tb";
 import { FaJava, FaLaptopCode } from "react-icons/fa";
 import { GiBearFace } from "react-icons/gi";
-import { LuFlaskConical, LuWrench, LuSparkles, LuBrainCircuit } from "react-icons/lu";
-import { VscVscode } from "react-icons/vsc";
+import { LuFlaskConical, LuWrench, LuSparkles, LuBrainCircuit, LuDrama, LuZap, LuLayers, LuClipboardCheck } from "react-icons/lu";
 
 export const navLinks = [
     { name: "About", href: "/" },
@@ -33,6 +32,7 @@ export const skills = [
             { name: "C#", icon: TbBrandCSharp, color: "text-purple-500" },
             { name: "C++", icon: SiCplusplus, color: "text-blue-600" },
             { name: "Java", icon: FaJava, color: "text-red-500" },
+            { name: "SQL", icon: SiPostgresql, color: "text-sky-400" },
             { name: "HTML5", icon: SiHtml5, color: "text-orange-500" },
             { name: "CSS3", icon: SiCss3, color: "text-blue-500" }
         ],
@@ -42,16 +42,21 @@ export const skills = [
         name: "Frameworks & Libraries",
         details: [
             { name: "React", icon: SiReact, color: "text-cyan-500" },
-            { name: "Redux", icon: SiRedux, color: "text-white" },
-            { name: "Zustand", icon: GiBearFace, color: "text-orange-900" },
+            { name: "React Native", icon: SiReact, color: "text-cyan-400" },
+            { name: "Expo", icon: SiExpo, color: "text-white" },
+            { name: "Next.js", icon: SiNextdotjs, color: "text-white" },
             { name: "Node.js", icon: SiNodedotjs, color: "text-lime-300" },
             { name: "Express.js", icon: SiExpress, color: "text-white" },
-            { name: "Next.js", icon: SiNextdotjs, color: "text-white" },
             { name: "Angular", icon: SiAngular, color: "text-red-600" },
             { name: ".NET", icon: SiDotnet, color: "text-white" },
-            { name: "Passport.js", icon: SiPassport, color: "text-green-400" },
+            { name: "Redux", icon: SiRedux, color: "text-white" },
+            { name: "Zustand", icon: GiBearFace, color: "text-orange-900" },
             { name: "Tailwind CSS", icon: SiTailwindcss, color: "text-blue-300" },
-            { name: "Mongoose", icon: SiMongoose, color: "text-orange-800" }
+            { name: "Drizzle ORM", icon: SiDrizzle, color: "text-lime-400" },
+            { name: "Mongoose", icon: SiMongoose, color: "text-orange-800" },
+            { name: "Passport.js", icon: SiPassport, color: "text-green-400" },
+            { name: "Zod", icon: SiZod, color: "text-blue-400" },
+            { name: "WebSockets", icon: SiSocketdotio, color: "text-white" }
         ],
         logo: { icon: SiFramework, color: "text-white" }
     },
@@ -60,13 +65,16 @@ export const skills = [
         details: [
             { name: "Git", icon: SiGit, color: "text-orange-600" },
             { name: "GitHub", icon: SiGithub, color: "text-white" },
-            { name: "VS Code", icon: VscVscode, color: "text-blue-500" },
+            { name: "GitHub Actions", icon: SiGithubactions, color: "text-blue-400" },
+            { name: "Docker", icon: SiDocker, color: "text-blue-500" },
             { name: "Postman", icon: SiPostman, color: "text-orange-500" },
             { name: "Vercel", icon: SiVercel, color: "text-white" },
             { name: "Render", icon: SiRender, color: "text-white"},
-            { name: "Netlify", icon: SiNetlify, color: "text-teal-400"},
-            { name: "MySQL", icon: SiMysql, color: "text-blue-300" },
-            { name: "MongoDB", icon: SiMongodb, color: "text-green-500" }
+            { name: "Supabase", icon: SiSupabase, color: "text-green-400" },
+            { name: "Redis", icon: SiRedis, color: "text-red-500" },
+            { name: "PostgreSQL", icon: SiPostgresql, color: "text-blue-400" },
+            { name: "MongoDB", icon: SiMongodb, color: "text-green-500" },
+            { name: "MySQL", icon: SiMysql, color: "text-blue-300" }
         ],
         logo: { icon: LuWrench, color: "text-white" }
     },
@@ -74,6 +82,8 @@ export const skills = [
         name: "Software Testing",
         details: [
             { name: "Jest", icon: SiJest, color: "text-red-600"},
+            { name: "Vitest", icon: SiVitest, color: "text-yellow-400" },
+            { name: "Playwright", icon: LuDrama, color: "text-green-500" },
             { name: "Pytest", icon: SiPytest, color: "text-blue-600" },
             { name: "React Testing Lib", icon: SiTestinglibrary, color: "text-red-500" },
             { name: "JUnit", icon: SiJunit5, color: "text-green-500" }
@@ -81,12 +91,15 @@ export const skills = [
         logo: { icon: LuFlaskConical, color: "text-white" }
     },
     {
-        name: "AI Tools",
+        name: "AI / LLM",
         details: [
-            { name: "Claude Code", icon: SiClaude, color: "text-orange-400" },
-            { name: "Gemini", icon: SiGooglegemini, color: "text-blue-400" },
             { name: "Claude API", icon: SiAnthropic, color: "text-orange-500" },
-            { name: "Prompt Engineering", icon: LuBrainCircuit, color: "text-purple-400" }
+            { name: "OpenAI API", icon: SiOpenai, color: "text-white" },
+            { name: "Groq", icon: LuZap, color: "text-red-400" },
+            { name: "Replicate", icon: LuLayers, color: "text-white" },
+            { name: "Claude Code", icon: SiClaude, color: "text-orange-400" },
+            { name: "Prompt Engineering", icon: LuBrainCircuit, color: "text-purple-400" },
+            { name: "LLM Evaluation", icon: LuClipboardCheck, color: "text-teal-400" }
         ],
         logo: { icon: LuSparkles, color: "text-white" }
     }
@@ -132,6 +145,8 @@ export const projects: Project[] = [
             "Data-driven content sourced from a typed content module"
         ]
     },
+    // AI Humanizer — hidden (GTechFin-owned product, not mine to showcase)
+    /*
     {
         slug: "ai-humanizer",
         name: "AI Humanizer App",
@@ -155,6 +170,7 @@ export const projects: Project[] = [
             "Next.js + Express on MongoDB, with atomic quota accounting and Playwright E2E tests"
         ]
     },
+    */
     {
         slug: "amibroke",
         name: "AmIBroke",
@@ -162,7 +178,7 @@ export const projects: Project[] = [
         stack: ["React Native", "Expo", "TypeScript", "Supabase", "Claude API", "RevenueCat"],
         src: amibroke,
         fit: "contain",
-        date: "May 2026 – Present",
+        date: "May 2026 – Aug 2026",
         github: "https://github.com/Ahmath708/Amibroke",
         overview: "A cross-platform mobile app (React Native / Expo) that helps a Gen Z audience make sense of their finances. Users describe their situation in plain English and get an AI-generated roast, a deterministic 0–100 health score, and actionable guidance — all backed by a Supabase edge-function architecture with subscription monetization. Originally a teammate's project, I took ownership and drove its redesign.",
         features: [
