@@ -7,7 +7,7 @@ import mangadb from "@/src/assets/mangadb.png";
 import aniguesser from "@/src/assets/aniguesser.png";
 import wordleClone from "@/src/assets/wordle-clone.png";
 import { StaticImageData } from "next/image";
-import { SiFramework, SiClaude, SiAnthropic, SiOpenai, SiPython, SiJavascript, SiTypescript, SiDotnet, SiCplusplus, SiMysql, SiHtml5, SiCss3, SiMongoose, SiPassport, SiNextdotjs, SiReact, SiExpo, SiAngular, SiRedux, SiTailwindcss, SiNodedotjs, SiExpress, SiDrizzle, SiZod, SiSocketdotio, SiMongodb, SiPostgresql, SiRedis, SiSupabase, SiGit, SiGithub, SiGithubactions, SiDocker, SiPostman, SiVercel, SiRender, SiPytest, SiTestinglibrary, SiJunit5, SiJest, SiVitest } from "react-icons/si";
+import { SiFramework, SiClaude, SiAnthropic, SiOpenai, SiPython, SiJavascript, SiTypescript, SiDotnet, SiCplusplus, SiMysql, SiHtml5, SiCss3, SiMongoose, SiPassport, SiNextdotjs, SiReact, SiExpo, SiAngular, SiFastapi, SiPydantic, SiTailwindcss, SiNodedotjs, SiExpress, SiDrizzle, SiZod, SiSocketdotio, SiMongodb, SiPostgresql, SiRedis, SiSupabase, SiGit, SiGithub, SiGithubactions, SiDocker, SiCloudflareworkers, SiN8N, SiVercel, SiPytest, SiTestinglibrary, SiJunit5, SiJest, SiVitest } from "react-icons/si";
 import { TbBrandCSharp } from "react-icons/tb";
 import { FaJava, FaLaptopCode } from "react-icons/fa";
 import { GiBearFace } from "react-icons/gi";
@@ -47,9 +47,10 @@ export const skills = [
             { name: "Next.js", icon: SiNextdotjs, color: "text-white" },
             { name: "Node.js", icon: SiNodedotjs, color: "text-lime-300" },
             { name: "Express.js", icon: SiExpress, color: "text-white" },
+            { name: "FastAPI", icon: SiFastapi, color: "text-teal-400" },
+            { name: "Pydantic", icon: SiPydantic, color: "text-pink-500" },
             { name: "Angular", icon: SiAngular, color: "text-red-600" },
             { name: ".NET", icon: SiDotnet, color: "text-white" },
-            { name: "Redux", icon: SiRedux, color: "text-white" },
             { name: "Zustand", icon: GiBearFace, color: "text-orange-900" },
             { name: "Tailwind CSS", icon: SiTailwindcss, color: "text-blue-300" },
             { name: "Drizzle ORM", icon: SiDrizzle, color: "text-lime-400" },
@@ -67,9 +68,9 @@ export const skills = [
             { name: "GitHub", icon: SiGithub, color: "text-white" },
             { name: "GitHub Actions", icon: SiGithubactions, color: "text-blue-400" },
             { name: "Docker", icon: SiDocker, color: "text-blue-500" },
-            { name: "Postman", icon: SiPostman, color: "text-orange-500" },
             { name: "Vercel", icon: SiVercel, color: "text-white" },
-            { name: "Render", icon: SiRender, color: "text-white"},
+            { name: "Cloudflare Workers", icon: SiCloudflareworkers, color: "text-orange-400" },
+            { name: "n8n", icon: SiN8N, color: "text-pink-500" },
             { name: "Supabase", icon: SiSupabase, color: "text-green-400" },
             { name: "Redis", icon: SiRedis, color: "text-red-500" },
             { name: "PostgreSQL", icon: SiPostgresql, color: "text-blue-400" },
